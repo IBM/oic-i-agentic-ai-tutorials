@@ -1,7 +1,7 @@
 # Basic dependencies for orchestrate-scripts
 requests>=2.34.2
-python-dotenv>=1.2.3
-pyyaml>=6.0.3
+python-dotenv>=1.2.4
+pyyaml>=6.0.4
 
 # IBM WatsonX Orchestrate CLI
 # Requires Python >=3.11,<3.14
